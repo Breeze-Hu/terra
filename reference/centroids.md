@@ -3,7 +3,7 @@
 SpatVector: Get the centroids of polygons or lines, or centroid-like
 points that are guaranteed to be inside the polygons or on the lines.
 
-SpatRaster: Get the centroid of all cells, or he (weighted) centroid of
+SpatRaster: Get the centroid of all cells, or the (weighted) centroid of
 the cells that are not `NA`.
 
 ## Usage
@@ -50,7 +50,7 @@ centroids(x, weighted=FALSE, na.rm=TRUE, lonlat=FALSE, data.frame=FALSE)
 - na.rm:
 
   logical. If `TRUE` cells that are `NA` are not included in the
-  computation. Cannot be combined with `na.rm=FALSE`
+  computation. Cannot be set to `FALSE` if `weighted=TRUE`
 
 - lonlat:
 
